@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1785770552993,
+      "tag": "0000_first_richard_fisk",
+      "breakpoints": true
+    }
+  ]
+}
